@@ -1,6 +1,6 @@
 # [HageSan's](https://www.instagram.com/hagesanja/) Portfolio
 
-NOTE: Its note completed yet, its under construction <br>
+NOTE: It's not completed yet, it's under construction <br>
  The application is hosted, but is still under construction <br>
 
 This is a custom portfolio page built for my client, designed to
