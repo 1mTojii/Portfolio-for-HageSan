@@ -1,27 +1,26 @@
 # [HageSan's](https://www.instagram.com/hagesanja/) Portfolio
 
-NOTE: It's not completed yet, it's under construction <br>
- The application is hosted, but is still under construction <br>
+NOTE: Still under construction. The site is already hosted, but it is not finished yet.
 
 This is a custom portfolio page built for my client, designed to
 sit at the center of their social presence.
 
 ## Live Preview
 
-Open `hagesan.html` directly in any browser, it's fully self-contained.
+Open `hagesanja/hagesan.html` directly in any browser, it's fully self-contained (it only loads its fonts from Google Fonts).
 
 ## What it includes
 
-- **Social link list** a nice list of outbound links,
+- **Social link list**: a nice list of outbound links,
   currently pointing to Instagram live, with YouTube, Facebook, TikTok,
   and Snapchat staged and ready to activate as those channels launch.
-- **Collaboration contact** a dedicated `mailto:` entry pre-filled with
+- **Collaboration contact**: a dedicated `mailto:` entry pre-filled with
   a subject line, so brand/collab inquiries land ready-to-answer instead
   of as a blank email.
 
 ## Tech stack
 
-- Plain HTML5 + CSS3 + vanilla JavaScript no libraries and no frameworks
+- Plain HTML5 + CSS3 + vanilla JavaScript, no libraries and no frameworks
 - Google Fonts: **Cormorant Garamond** (display serif) and **Mulish**
   (body sans-serif)
 - Inline SVG, animated and positioned via a small self-contained script
@@ -37,7 +36,7 @@ hagesanja/
 
 ## Why this exists
 
-Freelance/client project its a single-page, no-dependency landing site built
+Freelance/client project: it's a single-page, no-dependency landing site built
 to be lightweight, fast-loading, and easy for a non-technical client to
 eventually hand off content updates for (swap a link, swap a photo) without
 needing a CMS or hosting platform.
